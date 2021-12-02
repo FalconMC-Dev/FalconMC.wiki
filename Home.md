@@ -12,6 +12,7 @@
 
 ## Contributing
 - Project [architecture](https://github.com/GrizzlT/FalconMC/wiki/Architecture)
+- [Help wanted here!](https://github.com/GrizzlT/FalconMC/wiki/Help)
 - [Features and bugs](https://github.com/GrizzlT/FalconMC/issues)
 
 Make sure to check out our [Trello board](https://trello.com/b/0vSzpAUA/falcon-mc) for up-to-date development progress.
