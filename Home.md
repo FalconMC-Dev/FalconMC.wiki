@@ -13,3 +13,5 @@
 ## Contributing
 - Project architecture
 - Features and bugs
+
+Make sure to check out our [Trello board](https://trello.com/b/0vSzpAUA/falcon-mc) for up-to-date development progress.
