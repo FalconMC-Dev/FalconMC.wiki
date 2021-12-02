@@ -1,7 +1,7 @@
 # Welcome to the FalconMC wiki!
 
 ## Getting Started
-- [Installing](https://github.com/GrizzlT/FalconMC/wiki/Installation) from source
+- [Building](https://github.com/GrizzlT/FalconMC/wiki/Building) from source
 - [Setting up](https://github.com/GrizzlT/FalconMC/wiki/Setup) the server
 - [Config basics](https://github.com/GrizzlT/FalconMC/wiki/Config-basics)
 
