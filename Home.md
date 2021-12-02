@@ -1,17 +1,17 @@
 # Welcome to the FalconMC wiki!
 
 ## Getting Started
-- Installing from source
-- Setting up the server
-- Config basics
+- [Installing](https://github.com/GrizzlT/FalconMC/wiki/Installation) from source
+- [Setting up](https://github.com/GrizzlT/FalconMC/wiki/Setup) the server
+- [Config basics](https://github.com/GrizzlT/FalconMC/wiki/Config-basics)
 
 ## Plugin Development
-- Core API explained
-- Events
-- Custom packet handling (advanced)
+- [Core API explained](https://github.com/GrizzlT/FalconMC/wiki/Core-API)
+- [Events](https://github.com/GrizzlT/FalconMC/wiki/Events)
+- [Custom packet handling](https://github.com/GrizzlT/FalconMC/wiki/Custom-Packets) (advanced)
 
 ## Contributing
-- Project architecture
-- Features and bugs
+- Project [architecture](https://github.com/GrizzlT/FalconMC/wiki/Architecture)
+- [Features and bugs](https://github.com/GrizzlT/FalconMC/issues)
 
 Make sure to check out our [Trello board](https://trello.com/b/0vSzpAUA/falcon-mc) for up-to-date development progress.
